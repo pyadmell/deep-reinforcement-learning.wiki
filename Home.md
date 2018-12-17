@@ -6,6 +6,6 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [Issues in Using Function Approximation for Reinforcement Learning](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.73.3097&rep=rep1&type=pdf)
 
-[Neural fitted Q iteration–first experiences with a data efficient neural reinforcement learning method] ()
+[Neural fitted Q iteration–first experiences with a data efficient neural reinforcement learning method](http://ml.informatik.uni-freiburg.de/former/_media/publications/rieecml05.pdf)
 
 [Human-level control through deep reinforcement learning](http://files.davidqiu.com//research/nature14236.pdf)

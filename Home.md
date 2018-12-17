@@ -11,3 +11,7 @@ Welcome to the deep-reinforcement-learning wiki!
 [Neural fitted Q iteration–first experiences with a data efficient neural reinforcement learning method](http://ml.informatik.uni-freiburg.de/former/_media/publications/rieecml05.pdf)
 
 [Human-level control through deep reinforcement learning](http://files.davidqiu.com//research/nature14236.pdf)
+
+[Prioritized experienced replay](https://arxiv.org/pdf/1511.05952.pdf)
+
+[Deep Reinforcement Learning with Double Q-learning](https://arxiv.org/pdf/1509.06461.pdf)

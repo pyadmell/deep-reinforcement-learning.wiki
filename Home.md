@@ -24,4 +24,10 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [Noisy Networks for Exploration](https://arxiv.org/pdf/1706.10295.pdf)
 
-[Rainbow: Combining Improvements in Deep Reinforcement Learning](https://arxiv.org/pdf/1710.02298.pdf)
+[Rainbow: Cgradientombining Improvements in Deep Reinforcement Learning](https://arxiv.org/pdf/1710.02298.pdf)
+
+## Policy Gradient
+
+[Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/)
+
+[Write an AI to win at Pong from scratch with Reinforcement Learning](https://medium.com/@dhruvp/how-to-write-a-neural-network-to-play-pong-from-scratch-956b57d4f6e0)

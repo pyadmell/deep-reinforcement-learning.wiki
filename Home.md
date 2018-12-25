@@ -4,6 +4,10 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [Learning to see and act](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15a.pdf)
 
+[DDPG: Continuous control with deep reinforcement learning](https://arxiv.org/abs/1509.02971)
+
+[DQN-NAF: Continuous Deep Q-Learning with Model-based Acceleration](https://arxiv.org/pdf/1603.00748.pdf)
+
 ### Issues and Solutions:
 
 [Issues in Using Function Approximation for Reinforcement Learning](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.73.3097&rep=rep1&type=pdf)
@@ -24,7 +28,7 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [Noisy Networks for Exploration](https://arxiv.org/pdf/1706.10295.pdf)
 
-[Rainbow: Cgradientombining Improvements in Deep Reinforcement Learning](https://arxiv.org/pdf/1710.02298.pdf)
+[Rainbow: Combining Improvements in Deep Reinforcement Learning](https://arxiv.org/pdf/1710.02298.pdf)
 
 ## Policy Gradient
 

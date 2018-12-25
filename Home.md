@@ -31,3 +31,5 @@ Welcome to the deep-reinforcement-learning wiki!
 [Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/)
 
 [Write an AI to win at Pong from scratch with Reinforcement Learning](https://medium.com/@dhruvp/how-to-write-a-neural-network-to-play-pong-from-scratch-956b57d4f6e0)
+
+[Proximal Policy Optimization Algorithms](https://arxiv.org/pdf/1707.06347.pdf)

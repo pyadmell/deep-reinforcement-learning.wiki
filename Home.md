@@ -4,6 +4,10 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [ConvNets](http://cs231n.github.io/convolutional-networks/#conv)
 
+[Visualizing ConvNets](https://s3.amazonaws.com/video.udacity-data.com/topher/2018/April/5adf876c_visualizing-conv-nets/visualizing-conv-nets.pdf)
+
+[Guided Backprop Network Simplicity](https://s3.amazonaws.com/video.udacity-data.com/topher/2018/April/5adf8cd9_guided-backprop-network-simplicity/guided-backprop-network-simplicity.pdf)
+
 ## DQN
 
 [Learning to see and act](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15a.pdf)

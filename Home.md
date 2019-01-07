@@ -8,11 +8,13 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [Guided Backprop Network Simplicity](https://s3.amazonaws.com/video.udacity-data.com/topher/2018/April/5adf8cd9_guided-backprop-network-simplicity/guided-backprop-network-simplicity.pdf)
 
-## DQN
+## Deep-Q
 
 [Learning to see and act](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15a.pdf)
 
 [DDPG: Continuous control with deep reinforcement learning](https://arxiv.org/abs/1509.02971)
+
+[Distributed Distributional Deterministic Policy Gradients](https://openreview.net/pdf?id=SyZipzbCb)
 
 [DQN-NAF: Continuous Deep Q-Learning with Model-based Acceleration](https://arxiv.org/pdf/1603.00748.pdf)
 

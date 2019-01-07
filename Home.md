@@ -14,7 +14,7 @@ Welcome to the deep-reinforcement-learning wiki!
 
 [DDPG: Continuous control with deep reinforcement learning](https://arxiv.org/abs/1509.02971)
 
-[Distributed Distributional Deterministic Policy Gradients](https://openreview.net/pdf?id=SyZipzbCb)
+[D4PG: Distributed Distributional Deterministic Policy Gradients](https://openreview.net/pdf?id=SyZipzbCb)
 
 [DQN-NAF: Continuous Deep Q-Learning with Model-based Acceleration](https://arxiv.org/pdf/1603.00748.pdf)
 
